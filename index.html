@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L.A Gadgets Global Enterprises</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <h1 class="logo">L.A Gadgets <span>Global Enterprises</span></h1>
+            <p class="rc-number">RC: 7194556</p>
+        </div>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+            <button class="login-btn" id="openLogin">Customer Login</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Your Sure Plug for All Gadgets</h2>
+        <p>Phones, Laptops, Accessories, and Many More</p>
+        <a href="#products" class="cta-btn">Shop Now</a>
+    </section>
+
+    <main id="products" class="container">
+        <h3 class="section-title">Featured Products</h3>
+        <div class="grid">
+            
+            <div class="card">
+                <img src="https://unsplash.com" alt="iPhone">
+                <div class="card-content">
+                    <h4>Premium iPhone Series</h4>
+                    <p>Latest models available with complete accessories.</p>
+                    <button class="buy-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://unsplash.com" alt="MacBook Pro">
+                <div class="card-content">
+                    <h4>Apple MacBook Pro</h4>
+                    <p>High performance for creators and professionals.</p>
+                    <button class="buy-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://unsplash.com" alt="Dell XPS">
+                <div class="card-content">
+                    <h4>Dell XPS Laptop</h4>
+                    <p>Sleek design with a stunning borderless display.</p>
+                    <button class="buy-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://unsplash.com" alt="HP EliteBook">
+                <div class="card-content">
+                    <h4>HP EliteBook</h4>
+                    <p>Reliable business laptop with robust security.</p>
+                    <button class="buy-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://unsplash.com" alt="Lenovo ThinkPad">
+                <div class="card-content">
+                    <h4>Lenovo ThinkPad</h4>
+                    <p>Legendary keyboard performance and high durability.</p>
+                    <button class="buy-btn">Order Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://unsplash.com" alt="ASUS ROG Gaming">
+                <div class="card-content">
+                    <h4>ASUS ROG Gaming Laptop</h4>
+                    <p>Ultimate processing power for heavy gaming and rendering.</p>
+                    <button class="buy-btn">Order Now</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h4>Contact Us</h4>
+                <p><strong>Call/WhatsApp:</strong> 09014585036, 08106039449</p>
+                <p><strong>Email:</strong> lateefiv@gmail.com</p>
+                <p><strong>Address:</strong> Ikeja No 10, Idowu Lane, Shop 6, Lagos</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 L.A Gadgets Global Enterprises. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeLogin">&times;</span>
+            <h3>Customer Login</h3>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="Enter your password">
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
